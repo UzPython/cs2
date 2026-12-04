@@ -1,0 +1,1 @@
+cl_prefer_lefthanded 1; viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2; cl_crosshair_recoil 0; host_writeconfig
