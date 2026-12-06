@@ -3,3 +3,6 @@ cl_prefer_lefthanded 1; viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offs
 
 
 zoom_sensitivity_ratio 0.85; cl_crosshair_sniper_width 1; host_writeconfig
+
+
+viewmodel_offset_x -2.3; viewmodel_offset_y 0.8; viewmodel_offset_z -1.6; viewmodel_fov 68; viewmodel_presetpos 0; host_writeconfig
